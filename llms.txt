@@ -1,0 +1,64 @@
+# GIS Flow Lab
+
+> Geographic flow analysis, spatial statistics and GeoAI, led by Ran Tao at Wuhan University.
+
+## Core resources
+- [Home](https://bobyellow.github.io/)
+- [Research](https://bobyellow.github.io/research/)
+- [Publications](https://bobyellow.github.io/publications/)
+- [Methods](https://bobyellow.github.io/methods/)
+- [Software](https://bobyellow.github.io/software/)
+- [Tutorials](https://bobyellow.github.io/tutorials/)
+- [People](https://bobyellow.github.io/people/)
+
+## Scientific methods
+- [GGPR](https://bobyellow.github.io/methods/ggpr/): How can spatial similarity inform a predictive model?
+- [GeoGATs](https://bobyellow.github.io/methods/geogat/): Can graph attention model relationships among geographic observations?
+- [Local BiT](https://bobyellow.github.io/methods/bit/): How can two variables be compared locally without privileging their order?
+- [GWCCA](https://bobyellow.github.io/methods/gwcca/): How do relationships between two sets of indicators vary across space?
+- [PC-FlowLISA / FC-FlowLISA](https://bobyellow.github.io/methods/conditional-flowlisa/): How can confounding effects be controlled when studying OD flows?
+- [Flow K / Cross K](https://bobyellow.github.io/methods/flow-k/): Are discrete flow events clustered, dispersed or associated across scales?
+- [FlowLISA family](https://bobyellow.github.io/methods/flowlisa/): Which neighboring flows have unusually similar or different values?
+- [flowAMOEBA / density-based flows](https://bobyellow.github.io/methods/flow-clustering/): Where are clusters of origin–destination interactions?
+- [Longitudinal LISA](https://bobyellow.github.io/methods/longitudinal-lisa/): How can spatial patterns be compared across multiple time periods?
+- [OD-pair fixed effects](https://bobyellow.github.io/methods/od-fixed-effects/): How can unobserved pair-level heterogeneity be addressed in a gravity model?
+- [Incremental K-function](https://bobyellow.github.io/methods/incremental-k/): At which distance increments are spatial point patterns clustered?
+- [Intelligent Flow Data Reduction](https://bobyellow.github.io/methods/flow-data-reduction/): How can big spatial flow datasets be reduced without discarding the most important flows?
+
+## Publications
+- [Geographically Weighted Canonical Correlation Analysis: Local Spatial Associations Between Two Sets of Variables](https://bobyellow.github.io/papers/gwcca/) (2026). GWCCA extends canonical correlation analysis by weighting observations around each focal location. It estimates location-specific associations between two multivariate sets and provides a geographic perspective on how their relationships vary. The study includes synthetic experiments and a county-level health application.
+- [Controlling for confounding effects in spatial flow analysis with partial and full conditional FlowLISA methods](https://bobyellow.github.io/papers/conditional-flowlisa/) (2026). PC-FlowLISA and FC-FlowLISA are two conditional local statistics for analyzing spatial patterns in origin–destination flows under alternative confounding controls. The study compares how these choices affect detection and interpretation of flow associations in New York City taxi data. The methods address the distinction between observed association and association conditional on other measured factors.
+- [Decoding Electric Vehicle Adoption using XGBoost and SHAP Analysis](https://bobyellow.github.io/papers/ev-shap/) (2026). Uses explainable machine learning to examine nonlinear relationships between predictors and EV purchasing willingness in Florida.
+- [Evaluating Spatial Disparities in Public EV Charging Infrastructure Across the United States](https://bobyellow.github.io/papers/ev-charging/) (2026). Investigates geographic and socioeconomic disparities in the distribution of public electric vehicle charging infrastructure.
+- [Geographical Gaussian Process Regression: A Spatial Machine-Learning Model Based on Spatial Similarity](https://bobyellow.github.io/papers/ggpr/) (2025). GGPR extends Gaussian process regression using the geographic principle of spatial similarity. This is designed to help model relationships that are not captured by geographical proximity alone. The method is intended for both spatial prediction and exploratory spatial data analysis.
+- [Geographical Graph Attention Networks: Spatial Deep Learning Models for Spatial Prediction and Exploratory Spatial Data Analysis](https://bobyellow.github.io/papers/geogat/) (2025). GeoGATs integrate geographic similarity into graph attention. GeoGAT-P targets spatial prediction, while GeoGAT-E supports exploratory spatial analysis through locally weighted neighborhoods. The paper assesses the models using county-level data in the United States.
+- [A Reciprocal Statistic for Detecting the Full Range of Local Patterns of Bivariate Spatial Association](https://bobyellow.github.io/papers/bit/) (2025). Local BiT characterizes local relationships between pairs of spatial variables rather than emphasizing only combinations of extreme values. A reciprocal construction makes the statistic insensitive to variable ordering. It provides a way to examine non-extreme local association patterns, complementing existing bivariate LISA methods.
+- [Addressing the Fixed Effects in Gravity Model Based on Higher-Order Origin-Destination Pairs](https://bobyellow.github.io/papers/od-fixed-effects/) (2025). Estimates directional fixed effects at a higher geographic level by grouping individual flows into higher-order origin–destination dyads. The approach reveals spatial and temporal heterogeneity in gravity modeling.
+- [Shrinking Cities in China's Urban Network: A Data-Driven Exploration of Migration and Investment Flows](https://bobyellow.github.io/papers/shrinking-cities/) (2025). Examines the roles of shrinking cities in linked population movement and investment networks.
+- [Rethinking Shrinking Cities Through Urban Flows: Network-Based Insights into Coordinated Development](https://bobyellow.github.io/papers/coordinated-development/) (2025). Applies a coupling coordination degree model to migration and investment networks across 345 Chinese cities, revealing regional differences in coordinated urban development.
+- [Map Reading and Analysis with GPT-4V(ision)](https://bobyellow.github.io/papers/map-reading/) (2024). Investigates a multimodal language model's ability to interpret geographic information presented in maps.
+- [Border Effects for Domestic Travel in China during COVID-19 Pandemic](https://bobyellow.github.io/papers/border-effects/) (2024). Quantifies how administrative boundaries relate to observed interregional travel during the pandemic.
+- [Demographic Disparity and Influences in Electric Vehicle Adoption: A Florida Case Study](https://bobyellow.github.io/papers/florida-ev/) (2024). Examines how demographic and social factors relate to willingness to adopt electric vehicles in Florida.
+- [Measuring Spatio-Temporal Autocorrelation in Flow Data to Explore Human Mobility Patterns (利用地理流时空相关性分析揭示人群移动规律)](https://bobyellow.github.io/papers/mobility-autocorrelation-cn/) (2024). Compares spatial and space-time flow autocorrelation methods to identify human mobility patterns in intra-urban and interprovincial flows.
+- [Applying Local Indicators of Spatial Association to Analyze Longitudinal Data: The Absolute Perspective](https://bobyellow.github.io/papers/longitudinal-lisa/) (2023). A longitudinal LISA approach distinguishes absolute change in local patterns from changes relative to a period-specific baseline.
+- [Mapping with ChatGPT](https://bobyellow.github.io/papers/mapping-chatgpt/) (2023). Examines the potential for conversational AI to support map production.
+- [A Space-Time Flow LISA Approach for Panel Flow Data](https://bobyellow.github.io/papers/st-flowlisa/) (2023). Space-Time Flow LISA extends the local association framework for geographic flows to account for spatial and temporal neighborhoods. It helps identify time-dependent patterns in movement data and has been illustrated using interstate migration in the United States.
+- [Exploring the Spatiotemporal Relationships Between Search Flows and Travel Flows](https://bobyellow.github.io/papers/search-travel/) (2023). Studies links between geographic patterns of online searches and physical travel while retaining both origins and destinations.
+- [Evaluating COVID-19’s Impacts on Puerto Rican’s Travel Behaviors](https://bobyellow.github.io/papers/puerto-rico-travel/) (2023). Uses a modified gravity model to examine travel from Puerto Rico to the contiguous United States during the pandemic.
+- [A New Urban Change Detection Method Based on the Local G and Local Spatial Heteroscedasticity Statistics](https://bobyellow.github.io/papers/urban-detection/) (2022). A spatial-statistical approach to urban detection combines local concentration and heteroscedasticity.
+- [Big Spatial Flow Data Analytics](https://bobyellow.github.io/papers/big-spatial-flow-chapter/) (2021). A handbook chapter surveying analytical methods for geographic flows, their dyadic properties, spatial proximity, clustering, spatial association, and computational issues. Edited by Martin Werner and Yao-Yi Chiang; published by Springer.
+- [BiFlowLISA: Measuring Spatial Association for Bivariate Flow Data](https://bobyellow.github.io/papers/biflowlisa/) (2020). Extends local bivariate Moran analysis to aggregated OD flows, enabling comparisons such as taxi and ride-hailing travel markets.
+- [Examining Spatial Accessibility to COVID-19 Testing Sites in Florida](https://bobyellow.github.io/papers/covid-test-access/) (2020). Examines differences in access to COVID-19 testing using a multimodal two-step floating catchment area method and census-tract data for Florida.
+- [Boosting Computational Effectiveness in Big Spatial Flow Data Analysis with Intelligent Data Reduction](https://bobyellow.github.io/papers/flow-data-reduction/) (2020). Evaluates head/tail breaks as a data reduction strategy for large, heavy-tailed flow datasets, including flow clustering, network community detection and network centrality.
+- [Flow Cross K-function: A Bivariate Flow Analytical Method](https://bobyellow.github.io/papers/flow-cross-k/) (2019). Tests whether two kinds of discrete flow events occur near one another more or less often across spatial scales.
+- [flowAMOEBA: Identifying Regions of Anomalous Spatial Interactions](https://bobyellow.github.io/papers/flowamoeba/) (2019). Bottom-up optimization identifies anomalous interactions between regions whose boundaries need not coincide with predefined administrative units.
+- [flowHDBSCAN: A Hierarchical and Density-Based Spatial Flow Clustering Method](https://bobyellow.github.io/papers/flowhdbscan/) (2017). Adapts hierarchical density-based clustering to origin–destination flow observations.
+- [Spatial Cluster Detection in Spatial Flow Data](https://bobyellow.github.io/papers/flow-k/) (2016). Adapts multiscale spatial cluster analysis to complete flow events rather than analyzing their endpoints separately.
+- [A Density-Based Spatial Flow Cluster Detection Method](https://bobyellow.github.io/papers/flowdbscan/) (2016). Adapts density-based clustering to geographic flow events.
+- [A Hybrid Approach to Modeling Territorial Control in Violent Armed Conflicts](https://bobyellow.github.io/papers/territorial-control/) (2016). Introduces a GIS-based approach to measuring territorial control for geographic research in areas with limited transportation infrastructure.
+- [Detecting Clustering Scales with the Incremental K-Function: Comparison Tests on Actual and Simulated Geospatial Datasets](https://bobyellow.github.io/papers/incremental-k/) (2015). Examines clustering at discrete distance increments using an incremental K-function, contrasting it with the cumulative conventional K-function in simulations and real-world data.
+
+## Official profiles
+- [WHU faculty profile](https://jszy.whu.edu.cn/taoran/zh_CN/index.htm)
+- [Google Scholar](https://scholar.google.com/citations?user=WUk8QDAAAAAJ&hl=en)
+- [GitHub](https://github.com/bobyellow)

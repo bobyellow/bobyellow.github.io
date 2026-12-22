@@ -1,0 +1,3 @@
+User-agent: *
+Allow: /
+Sitemap: https://bobyellow.github.io/sitemap.xml
